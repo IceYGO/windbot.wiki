@@ -1,6 +1,9 @@
 WindBot用C#开发。C#比较易于使用，因此编写一个AI并不困难。本文以编写一个光道卡组为例，介绍编写WindBot AI的方法。
 
-There will be an English version of this document.
+English version:
+
+[How to create your WindBot AI](https://github.com/IceYGO/windbot/wiki/How-to-create-your-WindBot-AI)
+
 ## 准备工作
 * Visual Studio  
   在VS2015上测试通过，VS2010理论上可用.
